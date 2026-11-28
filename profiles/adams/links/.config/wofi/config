@@ -1,2 +1,11 @@
 mode=drun
+prompt=Search...
 allow_images=true
+normal_window=false
+matching=fuzzy
+insensitive=true
+gtk_dark=true
+orientation=vertical
+image_size=24
+key_expand=Right
+close_on_focus_loss=true
