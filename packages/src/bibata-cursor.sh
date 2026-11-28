@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+
 source ../bash-helpers.sh
 
 if [[ "$1" -ne "Amber" || "$1" -ne "Classic" || "$1" -ne "Ice" ]]; then
