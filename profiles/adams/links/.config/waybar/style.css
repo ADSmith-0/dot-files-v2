@@ -1,6 +1,6 @@
 * {
 	font-size: 12px;
-	font-family: "GoogleSansCode Nerd Font"
+	font-family: "GoogleSansCode Nerd Font", "lucide";
 }
 
 window#waybar {
