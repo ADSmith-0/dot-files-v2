@@ -4,8 +4,8 @@
 	"height": 45,
 	"reload_style_on_change": true,
   "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
-  "modules-center": ["clock"],
-  "modules-right": ["memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/pacman", "custom/power"],
+  "modules-center": ["clock",  "custom/pacman"],
+  "modules-right": ["memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
 	"wlr/taskbar": {
 		"format": "{icon}",
 		"icon-size": 18,
@@ -39,7 +39,15 @@
 		"persistent-only": true,
 	},
 	"clock": {
-		"format": "<span size='medium'>\ue087</span> {:%H:%M   <span size='medium'>\ue063</span> %d %b}",
+		"format": "<span size='small'>\ue087</span> {:%H:%M    <span size='small'>\ue063</span> %d %b}",
+	},
+	"custom/pacman": {
+    "format": "{}<span size='x-large'>\ue129</span>",
+		// "interval": 3600,                     // every hour
+		// "exec": "checkupdates | wc -l",       // # of updates
+		// "exec-if": "exit 0",                  // always run; consider advanced run conditions
+		// "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system
+		// "signal": 8
 	},
 	"memory": {
 		"interval": 60,
@@ -86,14 +94,6 @@
 		}
   },
 	//alternate
-	"custom/pacman": {
-    "format": "{}<span size='x-large'>\ue129</span>",
-		// "interval": 3600,                     // every hour
-		// "exec": "checkupdates | wc -l",       // # of updates
-		// "exec-if": "exit 0",                  // always run; consider advanced run conditions
-		// "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system
-		// "signal": 8
-	},
 	"custom/power": {
     "format": "<span size='large'>\ue140</span>",
 		"tooltip": false,

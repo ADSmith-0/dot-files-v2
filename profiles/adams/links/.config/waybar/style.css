@@ -1,5 +1,5 @@
 * {
-	font-size: 12px;
+	font-size: 0.75rem;
 	font-family: "Gabarito", "lucide";
 }
 
@@ -12,14 +12,14 @@ window#waybar {
 /* } */
 
 #taskbar {
-	padding: 0 5px;
+	padding: 0 0.25rem;
 }
 
 #taskbar button {
-	padding: 0 12px;
+	padding: 0 0.75rem;
 	border-radius: 0;
 	border-width: 0;
-	border-top: 2px solid transparent;
+	border-top: 0.125rem solid transparent;
 }
 
 #taskbar button:hover {
@@ -32,30 +32,30 @@ window#waybar {
 
 /* Current window */
 #window {
-	margin-left: 20px;
+	margin-left: 1.25rem;
 }
 
 .modules-center {
-	margin: 0 7px;
+	margin: 0 0.5rem;
 }
 
 #clock {
-	margin-left: 10px;
+	margin-left: 0.75rem;
 }
 
 .modules-right {
-	margin-right: 20px;
+	margin-right: 1.25rem;
 }
 
 .modules-right * {
-	margin: 0 10px;
+	margin: 0 0.75rem;
 }
 
 /* Workspaces */
 #workspaces {
-	font-size: 20px;
-	padding: 0 5px;
-	border-right: 2px solid rgba(59, 57, 57, 0.95);
+	font-size: 1.25rem;
+	padding: 0 0.25rem;
+	border-right: 0.125rem solid rgba(59, 57, 57, 0.95);
 }
 
 #workspaces button {
@@ -65,8 +65,8 @@ window#waybar {
 	font-weight: 800;
 	border: 0;
 	background-color: transparent;
-	border-top: 2px solid transparent;
-	margin-bottom: 5px;
+	border-top: 0.125rem solid transparent;
+	margin-bottom: 0.25rem;
 	color: #b0b0b0;
 }
 
@@ -108,6 +108,21 @@ window#waybar {
 #workspaces button.ws-4.active {
 	color: #55ffff;
 	border-color: #55ffff;
+}
+
+#clock {
+	font-size: 13px;
+	border-right: 0.125rem solid rgba(59, 57, 57, 0.95);
+	padding-right: 1rem;
+}
+
+#custom-pacman {
+	padding-left: 1rem;
+}
+
+#memory,
+#cpu {
+	font-family: "JetBrainsMono Nerd Font", "lucide";
 }
 
 /* Battery */
