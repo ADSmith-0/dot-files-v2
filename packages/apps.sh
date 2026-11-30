@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
 sudo pacman -Syu \
-	obsidian
+	obsidian \
+	discord
 
 ./src/zen-browser.sh
