@@ -47,12 +47,12 @@
 		"tooltip": false
 	},
 	"custom/pacman": {
-    "format": "{}<span size='x-large'>\ue129</span>",
-		// "interval": 3600,                     // every hour
-		// "exec": "checkupdates | wc -l",       // # of updates
-		// "exec-if": "exit 0",                  // always run; consider advanced run conditions
-		// "on-click": "termite -e 'sudo pacman -Syu'; pkill -SIGRTMIN+8 waybar", // update system
-		// "signal": 8
+    "format": "{} <span size='small'>\ue129</span>",
+		"interval": 3600,                     // every hour
+		"exec": "checkupdates | wc -l",       // # of updates
+		"exec-if": "exit 0",                  // always run; consider advanced run conditions
+		"on-click": "alacritty -e zsh -c 'sudo pacman -Syu; exec zsh '; pkill -SIGRTMIN+8 waybar", // update system
+		"signal": 8
 	},
 	"memory": {
 		"interval": 60,

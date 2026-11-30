@@ -5,6 +5,7 @@ sudo pacman -Syu \
 	fzf \
 	git \
 	less \
+	pacman-contrib \
 	ripgrep \
 	ssh \
 	stow \
