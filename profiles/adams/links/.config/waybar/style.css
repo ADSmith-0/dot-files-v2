@@ -116,6 +116,12 @@ window#waybar {
 	padding-right: 1rem;
 }
 
+#tray {
+	padding-left: 1rem;
+	padding-right: 1rem;
+	border-right: 0.125rem solid rgba(59, 57, 57, 0.95);
+}
+
 #custom-pacman {
 	padding-left: 1rem;
 }

@@ -4,7 +4,7 @@
 	"height": 45,
 	"reload_style_on_change": true,
   "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
-  "modules-center": ["clock",  "custom/pacman"],
+  "modules-center": ["clock",  "tray", "custom/pacman"],
   "modules-right": ["memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
 	"wlr/taskbar": {
 		"format": "{icon}",
@@ -40,6 +40,11 @@
 	},
 	"clock": {
 		"format": "<span size='small'>\ue087</span> {:%H:%M    <span size='small'>\ue063</span> %d %b}",
+	},
+	"tray": {
+		"icon-size": 20,
+		"spacing": 10,
+		"tooltip": false
 	},
 	"custom/pacman": {
     "format": "{}<span size='x-large'>\ue129</span>",
