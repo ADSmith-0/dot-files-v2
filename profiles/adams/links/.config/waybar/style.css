@@ -7,10 +7,6 @@ window#waybar {
 	background: rgb(25, 20, 19);
 }
 
-/* .modules-left { */
-/* 	margin-left: 20px; */
-/* } */
-
 #taskbar {
 	padding: 0 0.25rem;
 }
@@ -27,7 +23,7 @@ window#waybar {
 }
 
 #taskbar button.active {
-	border-color: #a9a9a9;
+	border-color: rgba(255, 255, 255, 0.7);
 }
 
 /* Current window */
@@ -41,6 +37,7 @@ window#waybar {
 
 #clock {
 	margin-left: 0.75rem;
+	font-weight: 600;
 }
 
 .modules-right {
@@ -48,7 +45,7 @@ window#waybar {
 }
 
 .modules-right * {
-	margin: 0 0.75rem;
+	margin-left: 0.5rem;
 }
 
 /* Workspaces */
@@ -126,10 +123,23 @@ window#waybar {
 	padding-left: 1rem;
 }
 
+#bluetooth {
+	padding-left: 1rem;
+	border-left: 0.125rem solid rgba(59, 57, 57, 0.95);
+	margin-left: 1rem;
+}
+
 #memory,
 #cpu {
 	font-family: "JetBrainsMono Nerd Font", "lucide";
+	font-weight: 800;
+	color: rgba(255, 255, 255, 0.7);
 }
+
+#cpu {
+	margin-left: 1rem;
+}
+
 
 /* Battery */
 #battery.below5 {
