@@ -4,8 +4,8 @@
 	"height": 45,
 	"reload_style_on_change": true,
   "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
-  "modules-center": ["clock",  "tray", "custom/pacman"],
-  "modules-right": ["memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
+  "modules-center": ["clock", "tray"],
+  "modules-right": ["custom/pacman", "memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
 	"wlr/taskbar": {
 		"format": "{icon}",
 		"icon-size": 18,

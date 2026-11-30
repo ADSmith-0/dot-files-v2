@@ -110,19 +110,18 @@ window#waybar {
 
 #clock {
 	font-size: 13px;
-	border-right: 0.125rem solid rgba(59, 57, 57, 0.95);
 	padding-right: 1rem;
 }
 
 #tray {
-	padding-left: 1rem;
 	padding-right: 1rem;
 	border-right: 0.125rem solid rgba(59, 57, 57, 0.95);
 }
 
 #custom-pacman {
-	padding-left: 1rem;
+	padding-right: 1rem;
 	color: rgba(255, 255, 255, 0.65);
+	border-right: 0.125rem solid rgba(59, 57, 57, 0.95);
 	font-size: 13px;
 	font-weight: 600;
 }
@@ -135,6 +134,10 @@ window#waybar {
 }
 
 #cpu {
+	margin-left: 1rem;
+}
+
+#memory {
 	margin-left: 1rem;
 }
 
