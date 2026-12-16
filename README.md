@@ -8,9 +8,6 @@
 - [Neovim](https://neovim.io/)
 
 ## TODO
-- Notifications
 - Idle timer
 - Styling
-- Finish up fonts
-- Workspaces
 - Edit keybindings for hyprland
