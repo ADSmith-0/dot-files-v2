@@ -10,6 +10,7 @@
 hl.on("hyprland.start", function ()
   hl.exec_cmd("hyprsunset")
   hl.exec_cmd("hyprlauncher -d")
+  hl.exec_cmd("hypridle")
   hl.exec_cmd('gsettings set org.gnome.desktop.interface color-scheme "prefer-dark"')
   hl.exec_cmd('gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3"')
   hl.exec_cmd('systemctl --user start hyprpolkitagent')
