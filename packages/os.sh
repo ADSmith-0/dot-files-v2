@@ -35,6 +35,9 @@ sudo pacman -Sy hyprcursor
 # Idle manager
 sudo pacman -Sy hypridle
 
+# Locking utility
+sudo pacman -Sy hyprlock
+
 # Shutdown utility
 sudo pacman -Sy hyprshutdown
 
