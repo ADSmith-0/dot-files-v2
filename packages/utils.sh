@@ -12,3 +12,4 @@ sudo pacman -Syu \
 	ripgrep \
 	ssh \
 	stow \
+	wtype \

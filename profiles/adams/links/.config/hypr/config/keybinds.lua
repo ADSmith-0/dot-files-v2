@@ -11,6 +11,7 @@ hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(Apps.fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(Apps.menu))
 hl.bind(mainMod .. " + COMMA",   hl.dsp.exec_cmd("app-switcher.sh"))
+hl.bind(mainMod .. " + PERIOD",   hl.dsp.exec_cmd("emoji-picker.sh"))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(Apps.browser))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
