@@ -5,7 +5,7 @@
 	"reload_style_on_change": true,
   "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
   "modules-center": ["clock", "tray"],
-  "modules-right": ["custom/pacman", "memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
+  "modules-right": ["custom/pacman", "custom/record", "memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
 	"wlr/taskbar": {
 		"format": "{icon}",
 		"icon-size": 18,
@@ -54,6 +54,15 @@
 		"on-click": "alacritty -e zsh -c 'sudo pacman -Syu; exec zsh '; pkill -SIGRTMIN+8 waybar", // update system
 		"signal": 8
 	},
+	"custom/record": {
+		"format": "<span size='large'>\ue1a5</span>",
+		"menu": "on-click",
+		"menu-file": "~/.config/waybar/record_menu.xml",
+		"menu-actions": {
+			"record-screen": "record.sh",
+			"record-area": "record.sh area",
+		},
+	},
 	"memory": {
 		"interval": 60,
 		"format": "{}% MEM",
@@ -80,7 +89,8 @@
 		"format-wifi": "<span size='xx-large'>{icon}</span>",
 		"tooltip-format": "{essid} ({signalStrength}%) {icon}",
 		"format-icons": ["\ue5f9", "\ue5f8", "\ue5f7", "\ue1ae"],
-		"format-disconnected": "\ue1af"
+		"format-disconnected": "\ue1af",
+		"format-disabled": "\ue1af"
 	},
   "battery": {
     "format": "<span size='xx-large'>{icon}</span>",
