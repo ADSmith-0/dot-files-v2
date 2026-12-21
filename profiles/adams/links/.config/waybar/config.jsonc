@@ -39,7 +39,7 @@
 		"persistent-only": true,
 	},
 	"clock": {
-		"format": "<span size='small'>\ue087</span> {:%H:%M    <span size='small'>\ue063</span> %d %b}",
+		"format": "<span size='small' weight='bold'>\ue087</span> {:%H:%M    <span size='small' weight='bold'>\ue063</span> %d %b}",
 	},
 	"tray": {
 		"icon-size": 20,
