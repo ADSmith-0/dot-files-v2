@@ -64,7 +64,9 @@
 		},
 	},
 	"custom/record": {
-		"format": "<span size='large'>\ue1a5</span>",
+		"exec": "~/.config/waybar/scripts/recording-status.sh",
+		"interval": 1,
+		"return-type": "json",
 		"menu": "on-click",
 		"menu-file": "~/.config/waybar/record_menu.xml",
 		"menu-actions": {
