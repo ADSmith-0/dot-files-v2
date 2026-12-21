@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 
 sudo pacman -Syu \
+	discord \
+	gnome-calculator \
 	obsidian \
-	discord
 
 ./src/zen-browser.sh
