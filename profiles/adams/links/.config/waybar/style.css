@@ -126,6 +126,11 @@ window#waybar {
 	font-weight: 600;
 }
 
+#custom-screenshot {
+	color: rgba(255, 255, 255, 0.65);
+	font-size: 13px;
+	font-weight: 600;
+}
 #custom-record {
 	padding-right: 1rem;
 	color: rgba(255, 255, 255, 0.65);

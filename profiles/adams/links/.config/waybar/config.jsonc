@@ -5,7 +5,7 @@
 	"reload_style_on_change": true,
   "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
   "modules-center": ["clock", "tray"],
-  "modules-right": ["custom/pacman", "custom/record", "memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
+  "modules-right": ["custom/pacman", "custom/screenshot", "custom/record", "memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
 	"wlr/taskbar": {
 		"format": "{icon}",
 		"icon-size": 18,
@@ -53,6 +53,15 @@
 		"exec-if": "exit 0",                  // always run; consider advanced run conditions
 		"on-click": "alacritty -e zsh -c 'sudo pacman -Syu; exec zsh '; pkill -SIGRTMIN+8 waybar", // update system
 		"signal": 8
+	},
+	"custom/screenshot": {
+		"format": "<span size='large'>\ue064</span>",
+		"menu": "on-click",
+		"menu-file": "~/.config/waybar/screenshot_menu.xml",
+		"menu-actions": {
+			"screenshot-screen": "screenshot.sh",
+			"screenshot-area": "screenshot.sh area",
+		},
 	},
 	"custom/record": {
 		"format": "<span size='large'>\ue1a5</span>",

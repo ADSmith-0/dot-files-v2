@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+OUTPUT_DIR="$HOME/Pictures"
+OUTPUT_FILENAME="$HOME/Pictures/Screenshot_$(date +"%F_%T").png"
+
+if [ "$1" == "area" ]; then
+	grim -c -g "$(slurp)" $OUTPUT_FILENAME
+else
+	grim -c $OUTPUT_FILENAME
+fi
+
+notify-send "Screenshot saved to $OUTPUT_FILENAME"
