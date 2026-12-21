@@ -1,11 +1,20 @@
 # Dot files config
 ## Stack
-- [Ly](https://github.com/fairyglade/ly)
-- [Arch](https://wiki.archlinux.org/title/Main_page)
-- [Hyprland](https://wiki.hypr.land/) (+ [ecosystem](https://wiki.hypr.land/hypr-ecosystem/))
-- [Waybar](https://github.com/Alexays/Waybar)
-- [Alacritty](https://alacritty.org/)
-- [Neovim](https://neovim.io/)
+- **Greeter** - [Ly](https://github.com/fairyglade/ly)
+- **OS** - [Arch](https://wiki.archlinux.org/title/Main_page)
+- **Tiling manager** - [hyprland](https://wiki.hypr.land/)
+	- **Idle manager** - [hypridle](https://wiki.hypr.land/hypr-ecosystem/user/hypridle/)
+	-	**Lock screen** - [hyprlock](https://wiki.hypr.land/hypr-ecosystem/user/hyprlock/)
+	-	**Blue light filter** - [hyprsunset](https://wiki.hypr.land/hypr-ecosystem/user/hyprsunset/)
+	- **Permissions checker** *(Like when an app asks for sudo permissions and gives the popup to enter your password)*- [hyprpolkitagent](https://wiki.hypr.land/hypr-ecosystem/user/hyprpolkitagent/)
+	- 	**Wallpapers** - [hyprpaper](https://wiki.hypr.land/hypr-ecosystem/user/hyprpaper/)
+	- 	**Cursor** - [hyprcursor](https://wiki.hypr.land/hypr-ecosystem/user/hyprcursor/)
+	- 	**Shutdown** - [hyprshutdown](https://wiki.hypr.land/hypr-ecosystem/user/hyprshutdown/)
+- **Taskbar** - [Waybar](https://github.com/Alexays/Waybar)
+- **Notifications** - [swaync](https://github.com/ErikReider/SwayNotificationCenter)
+- **File manager** - [Nautilus](https://wiki.archlinux.org/title/GNOME/Files)
+- **Terminal** - [Alacritty](https://alacritty.org/)
+- **Text editor** - [Neovim](https://neovim.io/)
 
 ## TODO
 - Add in notifications for recording and screenshotting
