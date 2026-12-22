@@ -11,6 +11,7 @@
 	- 	**Cursor** - [hyprcursor](https://wiki.hypr.land/hypr-ecosystem/user/hyprcursor/)
 	- 	**Shutdown** - [hyprshutdown](https://wiki.hypr.land/hypr-ecosystem/user/hyprshutdown/)
 - **Taskbar** - [Waybar](https://github.com/Alexays/Waybar)
+- **App launcher/window switcher/emoji picker/general menu** - [fuzzel](https://codeberg.org/dnkl/fuzzel)
 - **Notifications** - [swaync](https://github.com/ErikReider/SwayNotificationCenter)
 - **File manager** - [Nautilus](https://wiki.archlinux.org/title/GNOME/Files)
 - **Terminal** - [Alacritty](https://alacritty.org/)
