@@ -18,8 +18,6 @@
 - **Text editor** - [Neovim](https://neovim.io/)
 
 ## TODO
-- Make xml menus look nicer if possible
-- Move don't show record menu when clicking stop button
 - Allow a window to be maximised and add in keybinding for this
 - Fix hyprland layout
 - Edit keybindings for hyprland

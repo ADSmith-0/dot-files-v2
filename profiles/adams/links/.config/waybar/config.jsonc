@@ -56,23 +56,14 @@
 	},
 	"custom/screenshot": {
 		"format": "<span size='large'>\ue064</span>",
-		"menu": "on-click",
-		"menu-file": "~/.config/waybar/screenshot_menu.xml",
-		"menu-actions": {
-			"screenshot-screen": "screenshot.sh",
-			"screenshot-area": "screenshot.sh area",
-		},
+		"tooltip-format": "",
+		"on-click": "~/.config/waybar/screenshot_menu.sh 315",
 	},
 	"custom/record": {
 		"exec": "~/.config/waybar/scripts/recording-status.sh",
 		"interval": 1,
 		"return-type": "json",
-		"menu": "on-click",
-		"menu-file": "~/.config/waybar/record_menu.xml",
-		"menu-actions": {
-			"record-screen": "record.sh",
-			"record-area": "record.sh area",
-		},
+		"on-click": "~/.config/waybar/record_menu.sh 290",
 	},
 	"memory": {
 		"interval": 60,
@@ -119,17 +110,9 @@
 			"above80": 100,
 		}
   },
-	//alternate
 	"custom/power": {
     "format": "<span size='large'>\ue140</span>",
 		"tooltip": false,
-		"menu": "on-click",
-		"menu-file": "~/.config/waybar/power_menu.xml",
-		"menu-actions": {
-			"shutdown": "hyprshutdown",
-			"reboot": "reboot",
-			"suspend": "systemctl suspend",
-			"hibernate": "systemctl hibernate",
-		},
+		"on-click": "~/.config/waybar/power_menu.sh",
 	}
 }
