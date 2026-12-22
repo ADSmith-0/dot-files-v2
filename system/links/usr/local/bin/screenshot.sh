@@ -13,4 +13,4 @@ fi
 
 wl-copy < $OUTPUT_FILENAME
 
-notify-send "Screenshot saved to $OUTPUT_FILENAME"
+notify-send -a "OS" -u normal -t 3000 "Screenshot saved" "To $OUTPUT_FILENAME"
