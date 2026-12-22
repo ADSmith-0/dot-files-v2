@@ -7,6 +7,7 @@ sudo pacman -Syu \
 	fd \
 	fzf \
 	git \
+	github-cli \
 	less \
 	pacman-contrib \
 	ripgrep \
