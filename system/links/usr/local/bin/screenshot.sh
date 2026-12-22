@@ -3,6 +3,8 @@
 OUTPUT_DIR="$HOME/Pictures"
 OUTPUT_FILENAME="$HOME/Pictures/Screenshot_$(date +"%F_%T").png"
 
+sleep 0.3
+
 if [ "$1" == "area" ]; then
 	grim -c -g "$(slurp)" $OUTPUT_FILENAME
 else
