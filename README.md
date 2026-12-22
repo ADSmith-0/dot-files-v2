@@ -18,7 +18,6 @@
 - **Text editor** - [Neovim](https://neovim.io/)
 
 ## TODO
-- Allow a window to be maximised and add in keybinding for this
 - Fix hyprland layout
 - Edit keybindings for hyprland
 - Add in calendar for top bar
