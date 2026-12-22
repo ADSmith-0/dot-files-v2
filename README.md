@@ -18,6 +18,7 @@
 
 ## TODO
 - Add in notifications for recording and screenshotting
+- Make it so that screenshots are copied to clipboard as well as saved
 - Make xml menus look nicer if possible
 - Move don't show record menu when clicking stop button
 - Allow a window to be maximised and add in keybinding for this
@@ -27,3 +28,6 @@
 - Add more information to updating tooltip
 - Swap file system to hyprpicker?
 - Install image viewer and video viewer programs
+- Do styling for notifications
+- Add in work profile
+- Move common components outside of profiles (e.g. waybar config?)
