@@ -9,4 +9,6 @@ else
 	grim -c $OUTPUT_FILENAME
 fi
 
+wl-copy < $OUTPUT_FILENAME
+
 notify-send "Screenshot saved to $OUTPUT_FILENAME"
