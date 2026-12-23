@@ -57,13 +57,15 @@
 	"custom/screenshot": {
 		"format": "<span size='large'>\ue064</span>",
 		"tooltip-format": "",
-		"on-click": "~/.config/waybar/screenshot_menu.sh 315",
+		"on-click": "screenshot.sh area",
+		"on-click-right": "~/.config/waybar/screenshot_menu.sh 315",
 	},
 	"custom/record": {
 		"exec": "~/.config/waybar/scripts/recording-status.sh",
 		"interval": 1,
 		"return-type": "json",
-		"on-click": "~/.config/waybar/record_menu.sh 290",
+		"on-click": "record.sh area",
+		"on-click-right": "~/.config/waybar/record_menu.sh 290",
 	},
 	"memory": {
 		"interval": 60,

@@ -19,7 +19,6 @@
 
 ## TODO
 - Fix hyprland layout
-- Change screenshot and recording to be area by default, right-click for menu
 - Edit keybindings for hyprland
 - Add in calendar for top bar
 - Add more information to updating tooltip
