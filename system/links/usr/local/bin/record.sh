@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -e
+
 OUTPUT_FILENAME="$HOME/Videos/$(date +"%F_%T").mp4"
 
 if pgrep -x wf-recorder >/dev/null; then

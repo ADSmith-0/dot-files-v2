@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -e
+
 OUTPUT_DIR="$HOME/Pictures"
 OUTPUT_FILENAME="$HOME/Pictures/Screenshot_$(date +"%F_%T").png"
 
