@@ -19,6 +19,7 @@
 
 ## TODO
 - Fix hyprland layout
+- Change screenshot and recording to be area by default, right-click for menu
 - Edit keybindings for hyprland
 - Add in calendar for top bar
 - Add more information to updating tooltip
@@ -26,4 +27,6 @@
 - Install image viewer and video viewer programs
 - Do styling for notifications
 - Add in work profile
+- Add in icons to taskbar for when camera and microphone are in use
+- Make it so that opening a link for the browser focuses the browser
 - Move common components outside of profiles (e.g. waybar config?)
