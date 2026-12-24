@@ -113,6 +113,18 @@ window#waybar {
 	padding-right: 1rem;
 }
 
+#custom-notifications {
+	color: rgba(255, 255, 255, 0.95);
+	font-size: 13px;
+	font-weight: 600;
+	padding-left: 1rem;
+	border-left: 0.125rem solid rgba(59, 57, 57, 0.95);
+}
+
+#custom-notifications.notification {
+	color: #ff0000;
+}
+
 #tray {
 	padding-left: 1rem;
 	border-left: 0.125rem solid rgba(59, 57, 57, 0.95);
@@ -131,6 +143,7 @@ window#waybar {
 	font-size: 13px;
 	font-weight: 600;
 }
+
 #custom-record {
 	padding-right: 1rem;
 	color: rgba(255, 255, 255, 0.65);

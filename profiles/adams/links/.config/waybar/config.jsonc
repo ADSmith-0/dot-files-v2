@@ -4,7 +4,7 @@
 	"height": 45,
 	"reload_style_on_change": true,
   "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
-  "modules-center": ["clock", "tray"],
+  "modules-center": ["clock", "custom/notifications", "tray"],
   "modules-right": ["custom/pacman", "custom/screenshot", "custom/record", "memory", "cpu", "bluetooth", "pulseaudio", "network", "battery", "custom/power"],
 	"wlr/taskbar": {
 		"format": "{icon}",
@@ -40,6 +40,22 @@
 	},
 	"clock": {
 		"format": "<span size='small' weight='bold'>\ue087</span> {:%H:%M    <span size='small' weight='bold'>\ue063</span> %d %b}",
+	},
+	"custom/notifications": {
+		"tooltip": true,
+		"format": "<span size='large'>{icon}</span>",
+		"format-icons": {
+			"notification": "\ue42b",
+			"none": "\ue059",
+			"dnd-notifications": "\ue42b",
+			"dnd-none": "\ue059",
+		},
+		"return-type": "json",
+		"exec-if": "which swaync-client",
+		"exec": "swaync-client -swb",
+		"on-click": "swaync-client -t -sw",
+		"on-click-right": "swaync-client -d -sw",
+		"escape": true
 	},
 	"tray": {
 		"icon-size": 20,
