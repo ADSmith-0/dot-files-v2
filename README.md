@@ -21,7 +21,6 @@
 - Fix hyprland layout
 - Edit keybindings for hyprland
 - Add in calendar for top bar
-- Add more information to updating tooltip
 - Swap file system to hyprpicker?
 - Install image viewer and video viewer programs
 - Do styling for notifications
