@@ -3,14 +3,15 @@
 SUSPEND="Suspend"
 HIBERNATE="Hibernate"
 REBOOT="Reboot"
+LOGOUT="Logout"
 SHUTDOWN="Shutdown"
 
-OPTIONS=("$SUSPEND" "$HIBERNATE" "$REBOOT" "$SHUTDOWN")
+OPTIONS=("$SUSPEND" "$HIBERNATE" "$REBOOT" "$LOGOUT" "$SHUTDOWN")
 
 option=$(
 	for o in "${OPTIONS[@]}"; do
 		printf "%s\n" $o 
-	done | $HOME/.config/waybar/scripts/menu.sh
+	done | /etc/xdg/waybar/scripts/menu.sh
 )
 
 case $option in
@@ -23,7 +24,10 @@ case $option in
 	"$REBOOT")
 		reboot
 		;;
-	"$SHUTDOWN")
+	"$LOGOUT")
 		hyprshutdown
+		;;
+	"$SHUTDOWN")
+		shutdown now
 		;;
 esac

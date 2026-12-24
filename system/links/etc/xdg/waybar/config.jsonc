@@ -75,14 +75,14 @@
 		"format": "<span size='large'>\ue064</span>",
 		"tooltip-format": "",
 		"on-click": "screenshot.sh area",
-		"on-click-right": "~/.config/waybar/screenshot_menu.sh 315",
+		"on-click-right": "/etc/xdg/waybar/screenshot_menu.sh 315",
 	},
 	"custom/record": {
-		"exec": "~/.config/waybar/scripts/recording-status.sh",
+		"exec": "/etc/xdg/waybar/scripts/recording-status.sh",
 		"interval": 1,
 		"return-type": "json",
 		"on-click": "record.sh area",
-		"on-click-right": "~/.config/waybar/record_menu.sh 290",
+		"on-click-right": "/etc/xdg/waybar/record_menu.sh 290",
 	},
 	"memory": {
 		"interval": 60,
@@ -132,6 +132,6 @@
 	"custom/power": {
     "format": "<span size='large'>\ue140</span>",
 		"tooltip": false,
-		"on-click": "~/.config/waybar/power_menu.sh",
+		"on-click": "/etc/xdg/waybar/power_menu.sh",
 	}
 }
