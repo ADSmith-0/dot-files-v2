@@ -11,7 +11,6 @@ sudo pacman -Syu \
 	less \
 	pacman-contrib \
 	ripgrep \
-	ssh \
 	stow \
 	unzip \
 	wtype \
