@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-echo noto-fonts-emoji
+sudo pacman -Syu noto-fonts-emoji
