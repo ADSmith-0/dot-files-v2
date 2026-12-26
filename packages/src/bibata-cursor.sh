@@ -7,9 +7,9 @@ if [[ ! "$1" =~ ^(Amber|Classic|Ice)$ ]]; then
   exit 1
 fi
 
-curl -LO https://github.com/LOSEARDES77/Bibata-Cursor-hyprcursor/releases/download/v1.1/hypr_Bibata-Modern-$1.tar.gz
-DIR=/dot-files/system/links/usr/share/icons/bibata-${1,,}-hyprcursor
-mkdir -p $DIR
-tar -zxf hypr_Bibata-Modern-$1.tar.gz -C $DIR
-rm hypr_Bibata-Modern-$1.tar.gz
-cat "$DIR/manifest.hl"
+sudo curl -LO https://github.com/LOSEARDES77/Bibata-Cursor-hyprcursor/releases/download/v1.1/hypr_Bibata-Modern-$1.tar.gz
+DIR=/usr/share/icons/bibata-${1,,}-hyprcursor
+sudo mkdir -p $DIR
+sudo tar -zxf hypr_Bibata-Modern-$1.tar.gz -C $DIR
+sudo rm hypr_Bibata-Modern-$1.tar.gz
+sudo cat "$DIR/manifest.hl"
