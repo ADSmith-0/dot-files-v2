@@ -13,4 +13,5 @@ sudo pacman -Syu \
 	ripgrep \
 	ssh \
 	stow \
+	unzip \
 	wtype \
