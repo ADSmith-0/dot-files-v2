@@ -3,13 +3,13 @@ source ./bash-helpers.sh
 
 if [[ "$1" == "system" ]]; then
   cd system
-  sudo stow --adopt -t / links
+  sudo stow -t / links
   exit 0
 fi
 
 if [[ "$1" == "user" ]]; then
   cd profiles/"$USER"
-  stow --adopt -t /home/"$USER" links
+  stow -t /home/"$USER" links
   exit 0
 fi
 
