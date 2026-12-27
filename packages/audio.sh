@@ -2,6 +2,7 @@
 
 sudo pacman -Syu \
 	pipewire \
+	pipewire-pulse \
 	playerctl \
 	wireplumber \
 	alsa-utils \
