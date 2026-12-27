@@ -13,4 +13,5 @@ sudo pacman -Syu \
 	ripgrep \
 	stow \
 	unzip \
+	usbutils \
 	wtype \
