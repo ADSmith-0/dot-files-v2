@@ -7,3 +7,5 @@ sudo pacman -Syu \
 	wireplumber \
 	alsa-utils \
 	sof-firmware
+
+systemctl --user enable wireplumber pipewire pipewire-pulse
