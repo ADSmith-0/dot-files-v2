@@ -28,3 +28,11 @@
 - Add in icons to taskbar for when camera and microphone are in use
 - Make it so that opening a link for the browser focuses the browser
 - Move common components outside of profiles (e.g. waybar config?)
+
+### Fix for PC
+- Hover for workspaces messed up
+- Sort workspaces across dual monitors
+- Fix tmux-yank
+- Fix copy-pasting, doesn't seem to work super great, maybe need wl-copy
+- Fix font sizing for menus
+- Power icon appears to be black instead of white, need to fix as it blends into the taskbar background
