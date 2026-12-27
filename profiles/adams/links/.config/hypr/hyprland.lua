@@ -41,6 +41,12 @@ hl.env("XCURSOR_SIZE", "20")
 hl.env("HYPRCURSOR_SIZE", "20")
 hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
 
+
+------------------
+---- ON START ----
+------------------
+require("config.on_start")
+
 -----------------------
 ----- PERMISSIONS -----
 -----------------------
@@ -76,6 +82,14 @@ hl.config({
     },
 })
 
+------------------
+----  CURSOR  ----
+------------------
+hl.config({
+	cursor = {
+		no_hardware_cursors = 1, -- Force software rendered cursors so that they're affected by hyprsunset
+	}
+})
 
 ---------------
 ---- INPUT ----
