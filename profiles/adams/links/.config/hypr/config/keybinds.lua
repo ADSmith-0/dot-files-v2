@@ -27,17 +27,23 @@ hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
 
--- Move windows with mainMod + shift + arrow keys
-hl.bind(mainMod .. " + SHIFT + H",  hl.dsp.window.move({ workspace = "-1" }))
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ workspace = "+1" }))
-hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ workspace = "-1" }))
-hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ workspace = "+1" }))
-
 -- Move between workspaces
 hl.bind(mainMod .. " + CTRL + right", hl.dsp.focus({ workspace = "+1" }))
 hl.bind(mainMod .. " + CTRL + left",   hl.dsp.focus({ workspace = "-1" }))
 hl.bind(mainMod .. " + CTRL + L", hl.dsp.focus({ workspace = "+1" }))
 hl.bind(mainMod .. " + CTRL + H",   hl.dsp.focus({ workspace = "-1" }))
+
+-- Move windows between monitors
+hl.bind(mainMod .. " + SHIFT + up", hl.dsp.window.move({ monitor = "right" }))
+hl.bind(mainMod .. " + SHIFT + down",   hl.dsp.window.move({ monitor = "left" }))
+hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ monitor = "right" }))
+hl.bind(mainMod .. " + SHIFT + J",   hl.dsp.window.move({ monitor = "left" }))
+
+-- Move windows between workspaces
+hl.bind(mainMod .. " + SHIFT + H",  hl.dsp.window.move({ workspace = "-1" }))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ workspace = "+1" }))
+hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ workspace = "-1" }))
+hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ workspace = "+1" }))
 
 local function layout_bind(bind_table)
 	return function ()
