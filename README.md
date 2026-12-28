@@ -27,7 +27,6 @@
 - Add in work profile
 - Add in icons to taskbar for when camera and microphone are in use
 - Make it so that opening a link for the browser focuses the browser
-- Move common components outside of profiles (e.g. waybar config?)
 
 ### Fix for PC
 - Sort workspaces across dual monitors
