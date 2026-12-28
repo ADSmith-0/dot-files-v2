@@ -31,7 +31,6 @@
 ### Fix for PC
 - Fix headphones not working on startup
 - Fix tmux-yank
-- Fix font sizing for menus
 - Power icon appears to be black instead of white, need to fix as it blends into the taskbar background
 
 ### Check

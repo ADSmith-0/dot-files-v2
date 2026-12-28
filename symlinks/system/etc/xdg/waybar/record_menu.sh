@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 
+OFFSET=255
+
+if [[ "$(cat /etc/hostname)" == "europa" ]]; then
+	OFFSET=290
+fi
+
 if pgrep -x wf-recorder >/dev/null; then
 	record.sh
 else
@@ -11,7 +17,7 @@ else
 	option=$(
 		for o in "${OPTIONS[@]}"; do
 			printf "%s\n" $o 
-		done | /etc/xdg/waybar/scripts/menu.sh "$1"
+		done | /etc/xdg/waybar/scripts/menu.sh "$OFFSET"
 	)
 
 	case $option in
