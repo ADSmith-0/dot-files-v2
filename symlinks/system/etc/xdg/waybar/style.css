@@ -3,6 +3,12 @@
 	font-family: "Gabarito", "lucide";
 }
 
+button:hover {
+	box-shadow: inherit;
+	text-shadow: inherit;
+	background: inherit;
+}
+
 window#waybar {
 	background: rgb(25, 20, 19);
 }
