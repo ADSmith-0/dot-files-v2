@@ -1,15 +1,13 @@
 #!/usr/bin/env bash
-source ./bash-helpers.sh
+source ../bash-helpers.sh
 
 if [[ "$1" == "system" ]]; then
-  cd system
-  sudo stow -t / --no-folding links
+  sudo stow -t / --no-folding system
   exit 0
 fi
 
 if [[ "$1" == "user" ]]; then
-  cd profiles/"$USER"
-  stow -t /home/"$USER" --no-folding links
+  stow -t /home/"$USER" --no-folding "$USER"
   exit 0
 fi
 
