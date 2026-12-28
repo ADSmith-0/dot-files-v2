@@ -29,7 +29,10 @@
 - Make it so that opening a link for the browser focuses the browser
 
 ### Fix for PC
-- Sort workspaces across dual monitors
+- Fix headphones not working on startup
 - Fix tmux-yank
 - Fix font sizing for menus
 - Power icon appears to be black instead of white, need to fix as it blends into the taskbar background
+
+### Check
+- Camera, mic and screensharing for PC

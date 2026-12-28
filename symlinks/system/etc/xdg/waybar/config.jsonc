@@ -40,6 +40,9 @@
 		"persistent-workspaces": {
 			"*": 4, // 4 workspaces by default on every monitor
 		},
+		"on-scroll-up": "hyprctl dispatch split-workspace -1",
+		"on-scroll-down": "hyprctl dispatch split-workspace +1",
+		"all-outputs": false, // recommended
 		"persistent-only": true,
 	},
 	"clock": {

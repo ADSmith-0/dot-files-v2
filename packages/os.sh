@@ -66,3 +66,8 @@ sudo pacman -Sy waybar
 
 # Program picker
 sudo pacman -Sy fuzzel
+
+DIR=~/.config/hypr/plugins
+mkdir -p "$DIR"
+cd "$DIR"
+git clone https://github.com/zjeffer/split-monitor-workspaces.git

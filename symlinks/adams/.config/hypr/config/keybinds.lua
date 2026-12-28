@@ -2,6 +2,8 @@ local Apps = require("config.Apps")
 
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
+local smw = require("../plugins.split-monitor-workspaces")
+
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(Apps.terminal))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
@@ -27,23 +29,23 @@ hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
 
--- Move between workspaces
-hl.bind(mainMod .. " + CTRL + J", hl.dsp.focus({ workspace = "+1" }))
-hl.bind(mainMod .. " + CTRL + K",   hl.dsp.focus({ workspace = "-1" }))
-hl.bind(mainMod .. " + CTRL + down", hl.dsp.focus({ workspace = "+1" }))
-hl.bind(mainMod .. " + CTRL + up",   hl.dsp.focus({ workspace = "-1" }))
-
 -- Move windows between monitors
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ monitor = "right" }))
 hl.bind(mainMod .. " + SHIFT + H",   hl.dsp.window.move({ monitor = "left" }))
 hl.bind(mainMod .. " + SHIFT + right", hl.dsp.window.move({ monitor = "right" }))
 hl.bind(mainMod .. " + SHIFT + left",   hl.dsp.window.move({ monitor = "left" }))
 
+-- Move between workspaces
+hl.bind(mainMod .. " + CTRL + J", smw.workspace("+1"))
+hl.bind(mainMod .. " + CTRL + K",  smw.workspace("-1"))
+hl.bind(mainMod .. " + CTRL + down", smw.workspace("+1"))
+hl.bind(mainMod .. " + CTRL + up",   smw.workspace("-1"))
+
 -- Move windows between workspaces
-hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ workspace = "+1" }))
-hl.bind(mainMod .. " + SHIFT + K",  hl.dsp.window.move({ workspace = "-1" }))
-hl.bind(mainMod .. " + SHIFT + down", hl.dsp.window.move({ workspace = "+1" }))
-hl.bind(mainMod .. " + SHIFT + up",  hl.dsp.window.move({ workspace = "-1" }))
+hl.bind(mainMod .. " + SHIFT + J", smw.move_to_workspace("+1"))
+hl.bind(mainMod .. " + SHIFT + K",  smw.move_to_workspace("-1"))
+hl.bind(mainMod .. " + SHIFT + down", smw.move_to_workspace("+1"))
+hl.bind(mainMod .. " + SHIFT + up",  smw.move_to_workspace("-1"))
 
 local function layout_bind(bind_table)
 	return function ()
@@ -73,12 +75,13 @@ hl.bind(mainMod .. " + SHIFT + TAB",  layout_bind({
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
-for i = 1, 10 do
-	local key = i % 10 -- 10 maps to key 0
-	hl.bind(mainMod .. " + " .. key,             hl.dsp.focus({ workspace = i}))
-	hl.bind(mainMod .. " + SHIFT + " .. key,     hl.dsp.window.move({ workspace = i }))
-end
 
+for i = 1, smw.get_amount_of_workspaces() do
+    local n = tostring(i)
+    if n == "10" then n = "0" end -- Optional if you configured 10 workspaces: bind workspace 10 to SUPER + 0
+    hl.bind(mainMod .. " +" .. n, smw.workspace(n))
+    hl.bind(mainMod .. " + SHIFT +" .. n, smw.move_to_workspace_silent(n))
+end
 
 hl.bind(mainMod .. " + G", function ()
 	local layouts   = {"dwindle", "monocle" }
@@ -112,8 +115,8 @@ end)
 hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 -- Scroll through existing workspaces with mainMod + scroll
-hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "+1" }))
-hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "-1" }))
+hl.bind(mainMod .. " + mouse_down", smw.workspace("+1"))
+hl.bind(mainMod .. " + mouse_up", smw.workspace("-1"))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })

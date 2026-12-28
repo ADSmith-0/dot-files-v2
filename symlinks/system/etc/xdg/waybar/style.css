@@ -78,38 +78,46 @@ window#waybar {
 	color: #f0f0f0;
 }
 
-#workspaces button.ws-1:hover {
+#workspaces button.ws-1:hover,
+#workspaces button.ws-5:hover {
 	border-color: #ff00ff;
 }
 
-#workspaces button.ws-1.active {
+#workspaces button.ws-1.visible,
+#workspaces button.ws-5.visible {
 	color: #ff00ff;
 	border-color: #ff00ff;
 }
 
-#workspaces button.ws-2:hover {
+#workspaces button.ws-2:hover,
+#workspaces button.ws-6:hover {
 	border-color: #ff7700;
 }
 
-#workspaces button.ws-2.active {
+#workspaces button.ws-2.visible,
+#workspaces button.ws-6.visible {
 	color: #ff7700;
 	border-color: #ff7700;
 }
 
-#workspaces button.ws-3:hover {
+#workspaces button.ws-3:hover,
+#workspaces button.ws-7:hover {
 	border-color: #ffcc00;
 }
 
-#workspaces button.ws-3.active {
+#workspaces button.ws-3.visible,
+#workspaces button.ws-7.visible {
 	color: #ffcc00;
 	border-color: #ffcc00;
 }
 
-#workspaces button.ws-4:hover {
+#workspaces button.ws-4:hover,
+#workspaces button.ws-8:hover {
 	border-color: #55ffff;
 }
 
-#workspaces button.ws-4.active {
+#workspaces button.ws-4.visible,
+#workspaces button.ws-8.visible {
 	color: #55ffff;
 	border-color: #55ffff;
 }
