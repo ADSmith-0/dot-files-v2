@@ -60,9 +60,9 @@ window#waybar {
 	transition: all 150ms ease-in-out;
 	/* margin-left: 5px; */
 	border-radius: 0px;
-	font-weight: 800;
+	font-weight: 700;
 	border: 0;
-	background-color: transparent;
+	background: transparent;
 	border-top: 0.125rem solid transparent;
 	margin-bottom: 0.25rem;
 	color: #b0b0b0;

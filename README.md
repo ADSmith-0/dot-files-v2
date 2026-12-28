@@ -30,7 +30,6 @@
 - Move common components outside of profiles (e.g. waybar config?)
 
 ### Fix for PC
-- Hover for workspaces messed up
 - Sort workspaces across dual monitors
 - Fix tmux-yank
 - Fix copy-pasting, doesn't seem to work super great, maybe need wl-copy
