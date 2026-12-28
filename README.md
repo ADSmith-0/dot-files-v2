@@ -19,7 +19,6 @@
 
 ## TODO
 - Fix hyprland layout
-- Edit keybindings for hyprland
 - Add in calendar for top bar
 - Swap file system to hyprpicker?
 - Install image viewer and video viewer programs
@@ -30,7 +29,6 @@
 
 ### Fix for PC
 - Fix headphones not working on startup
-- Fix tmux-yank
 
 ### Check
 - Camera, mic and screensharing for PC
