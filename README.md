@@ -32,6 +32,5 @@
 ### Fix for PC
 - Sort workspaces across dual monitors
 - Fix tmux-yank
-- Fix copy-pasting, doesn't seem to work super great, maybe need wl-copy
 - Fix font sizing for menus
 - Power icon appears to be black instead of white, need to fix as it blends into the taskbar background

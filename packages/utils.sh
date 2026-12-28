@@ -14,4 +14,5 @@ sudo pacman -Syu \
 	stow \
 	unzip \
 	usbutils \
+	wl-clipboard \
 	wtype \
