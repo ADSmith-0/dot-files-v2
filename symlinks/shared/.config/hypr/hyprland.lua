@@ -16,6 +16,10 @@
 -- Create your files separately and then require them like this:
 -- require("myColors")
 
+f = io.open("/etc/hostname", "r")
+io.input(f)
+hostname = io.read()
+io.close(f)
 
 ------------------
 ---- MONITORS ----
