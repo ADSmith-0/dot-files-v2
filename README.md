@@ -26,6 +26,7 @@
 - Add in work profile
 - Add in icons to taskbar for when camera and microphone are in use
 - Make it so that opening a link for the browser focuses the browser
+- Make right-click for notifications dismiss all notifications
 
 ### Fix for PC
 - Fix headphones not working on startup
