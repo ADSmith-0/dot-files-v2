@@ -16,28 +16,12 @@
 -- Create your files separately and then require them like this:
 -- require("myColors")
 
-f = io.open("/etc/hostname", "r")
-io.input(f)
-hostname = io.read()
-io.close(f)
-
 ------------------
 ---- MONITORS ----
 ------------------
 
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
-hl.monitor({
-    output   = "DP-2",
-    mode     = "1920x1080@60",
-    position = "0x0",
-    scale    = 1,
-})
-hl.monitor({
-    output   = "DP-1",
-    mode     = "1920x1080@60",
-    position = "1920x0",
-    scale    = 1,
-})
+require("config.monitors")
 
 local smw = require("plugins.split-monitor-workspaces")
 
