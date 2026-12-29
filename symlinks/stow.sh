@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
+set -e
+
 source ../bash-helpers.sh
+
+./diff.sh
 
 if [[ "$1" == "system" ]]; then
   sudo stow -t / --no-folding system
