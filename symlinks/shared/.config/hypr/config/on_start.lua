@@ -1,3 +1,5 @@
+local Utils = require("config.Utils")
+
 -------------------
 ---- AUTOSTART ----
 -------------------
@@ -16,4 +18,9 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd('systemctl --user start hyprpolkitagent')
   hl.exec_cmd("nm-applet")
   hl.exec_cmd("waybar & hyprpaper")
+	if Utils.get_user() == "adams-work" then
+		hl.exec_cmd("zen")
+		hl.exec_cmd("discord")
+		hl.exec_cmd("alacritty")
+	end
 end)
