@@ -7,6 +7,7 @@ if [[ "$1" == "system" ]]; then
 fi
 
 if [[ "$1" == "user" ]]; then
+  stow -t /home/"$USER" --no-folding shared
   stow -t /home/"$USER" --no-folding "$USER"
   exit 0
 fi
