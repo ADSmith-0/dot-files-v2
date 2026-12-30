@@ -26,7 +26,7 @@ selected_name=$(basename "$selected" | tr . _)
 tmux_running=$(pgrep tmux)
 
 if ! tmux has-session -t=$selected_name 2> /dev/null; then
-	if [[ "$selected" == *\/comhairle ]]; then
+	if [[ "$selected" =~ .*comhairle.* ]]; then
 		tmux new-session -d -s $selected_name -c "$selected/ui" -n "UI"
 		sleep 0.5
 		tmux send-keys -t $selected_name "nvim" C-m
