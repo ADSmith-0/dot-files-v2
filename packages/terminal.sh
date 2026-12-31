@@ -5,6 +5,10 @@ sudo pacman -Syu \
 	zsh \
 	tmux
 
-./src/oh-my-zsh.sh
-./src/tpm.sh
-./src/nvim.sh
+cd src
+./oh-my-zsh.sh
+./tpm.sh
+./nvim.sh
+
+cd ../../scripts
+./fix-undercurl.sh
